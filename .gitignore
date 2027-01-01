@@ -1,0 +1,5 @@
+.venv/
+results/
+*.log
+*.apk
+__pycache__/
