@@ -14,7 +14,8 @@ Scope follows the APK in the repository (app/app-release.apk). The source code i
 | TC08 | Reminder fields | Turn the reminder switch on, then off | Date and time fields show, then hide | Automated |
 | TC09 | Night mode | Settings, tap Night Mode | Summary reads "Night mode is on" | Automated |
 | TC10 | About | Menu, About | Version is shown | Automated |
-| TC11 | Past reminder | Set a date/time in the past, save | User is told the date is in the past | Manual |
-| TC12 | Notification | Set a reminder 1 minute ahead, wait | Notification is shown and opens the todo | Manual |
-| TC13 | Snooze / remove | Open the notification, snooze or remove | Reminder is rescheduled or todo removed | Manual |
-| TC14 | Reorder | Long-press and drag a todo | New order remains after restart | Manual |
+| TC11 | Past reminder | Set a time in the past | Warning says the date is in the past | Automated |
+| TC12 | Notification | Set a reminder 2 minutes ahead, wait | Notification is shown | Automated |
+| TC13 | Remove from reminder | Open the notification, tap Remove | Todo is removed | Automated |
+| TC14 | Reorder | Long-press and drag a todo, restart the app | New order is kept | Automated |
+| TC15 | Snooze | Open the notification, snooze | Todo stays with a new reminder time | Automated |
